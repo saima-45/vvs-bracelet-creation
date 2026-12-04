@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+  <meta name="theme-color" content="#fbf7f3">
+  <meta name="description" content="VVS Bracelet Creation — Handcrafted jewellery, bracelets, phone charms, keychains, pipe-cleaner bouquets & curated gift hampers.">
+  <title>VVS Bracelet Creation — Handmade Treasures</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="VVS Bracelet Creation home">
+      <img class="brand-logo" src="assets/logo.webp" alt="VVS Bracelet Creation logo">
+      <span>
+        <strong>VVS</strong>
+        <small>BRACELET CREATION</small>
+      </span>
+    </a>
+    <nav id="mainNav">
+      <a href="#shop">Shop</a>
+      <a href="#about">Our Story</a>
+      <a href="#custom">Custom Orders</a>
+      <a href="https://www.instagram.com/vvs_bracelet_creation/" target="_blank" rel="noopener">Instagram ↗</a>
+    </nav>
+    <div class="header-actions">
+      <a class="nav-insta" href="https://www.instagram.com/vvs_bracelet_creation/" target="_blank" rel="noopener" aria-label="Follow @vvs_bracelet_creation on Instagram">@vvs_bracelet_creation</a>
+      <a class="nav-cta" href="#shop">Explore collection <span>↗</span></a>
+    </div>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">MADE BY HAND · MADE WITH HEART</p>
+        <h1>Little details.<br><em>Lovely things.</em></h1>
+        <p class="hero-text">Thoughtful handmade bracelets, resin keepsakes, anti-tarnish necklaces, pipe-cleaner blooms, and custom gift hampers crafted to make everyday styling and gifting feel personal.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#shop">Shop the collection <span>↗</span></a>
+          <a class="button outline-insta" href="https://www.instagram.com/vvs_bracelet_creation/" target="_blank" rel="noopener">Instagram @vvs_bracelet_creation ↗</a>
+        </div>
+        <div class="hero-note">
+          <span class="note-dot"></span> Handcrafted pieces · Custom names, initials &amp; hampers available
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-frame">
+          <img src="assets/hero-showcase.webp" alt="VVS Bracelet Creation curated jewelry, bracelets, earrings, keychains and phone charms showcase">
+          <span class="image-tag">Handcrafted Treasures</span>
+        </div>
+        <div class="round-stamp">
+          <img src="assets/logo.webp" alt="VVS Seal">
+        </div>
+        <span class="sparkle s1">✳</span>
+        <span class="sparkle s2">✧</span>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span>✦ Handcrafted with love</span>
+      <span>✦ Custom names &amp; initials</span>
+      <span>✦ Curated gift boxes &amp; hampers</span>
+      <span>✦ Direct WhatsApp &amp; Instagram orders</span>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE VVS COLLECTION</p>
+          <h2>Find your little favourite</h2>
+          <p class="muted">Browse our handcrafted designs with transparent pricing. Tap any item to inspect angles, customize names/letters, or order on WhatsApp.</p>
+        </div>
+        <span class="count" id="resultCount">Loading designs</span>
+      </div>
+
+      <div class="shop-tools">
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="All">All designs</button>
+          <button class="filter" data-filter="Bracelets">Bracelets</button>
+          <button class="filter" data-filter="Jewellery">Jewellery</button>
+          <button class="filter" data-filter="Keychains & Charms">Keychains &amp; charms</button>
+          <button class="filter" data-filter="Flowers & Gifts">Flowers &amp; gifts</button>
+          <button class="filter" data-filter="Accessories">Accessories</button>
+        </div>
+        <label class="search">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Search by name, #number, charm…" aria-label="Search products">
+        </label>
+      </div>
+
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="empty hidden" id="emptyState">No designs match that search. Try another word or choose “All designs”.</p>
+    </section>
+
+    <section class="custom-band" id="custom">
+      <div>
+        <p class="eyebrow">A PERSONAL TOUCH</p>
+        <h2>Have something special in mind?</h2>
+        <p>Personalise letter-bead bracelets, pressed-flower resin keychains, couple sets, or build a custom Polaroid &amp; flower gift box tailored to your budget and colour palette.</p>
+      </div>
+      <div class="custom-band-actions">
+        <a class="button light" href="#contact">Make a custom enquiry <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-logo-wrap">
+        <img src="assets/logo.webp" alt="VVS Bracelet Creation emblem">
+        <span>✳</span>
+      </div>
+      <div>
+        <p class="eyebrow">A LITTLE ABOUT US</p>
+        <h2>Handmade, with care.</h2>
+        <p>VVS Bracelet Creation is a boutique handmade studio crafting beaded bracelets, anti-tarnish chains, real pressed-flower resin jewellery, plush pipe-cleaner bouquets, and thoughtful gift hampers.</p>
+        <p class="muted">Follow our latest drops and behind-the-scenes creations on Instagram <a class="inline-link" href="https://www.instagram.com/vvs_bracelet_creation/" target="_blank" rel="noopener">@vvs_bracelet_creation</a>, or message us directly on WhatsApp to place an order.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div>
+        <p class="eyebrow">LET'S TALK &amp; ORDER</p>
+        <h2>Ready to order or customise?</h2>
+        <p class="muted">Share your chosen product number and any custom name, letter, or colour preferences. Connect with us on WhatsApp or Instagram DM.</p>
+        <div class="social-pills">
+          <a class="social-pill insta" href="https://www.instagram.com/vvs_bracelet_creation/" target="_blank" rel="noopener">
+            <span>Instagram:</span> <strong>@vvs_bracelet_creation ↗</strong>
+          </a>
+        </div>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon">♡</span>
+        <strong>Order via WhatsApp</strong>
+        <p>Message either of our official VVS numbers directly for instant order confirmation, customisation &amp; delivery details:</p>
+        <div class="wa-buttons">
+          <button class="button primary full" data-wa="919510565323">WhatsApp: +91 95105 65323 ↗</button>
+          <button class="button secondary full" data-wa="919898118757">WhatsApp: +91 98981 18757 ↗</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home">
+      <img class="brand-logo small" src="assets/logo.webp" alt="VVS Bracelet Creation">
+      <span>
+        <strong>VVS</strong>
+        <small>BRACELET CREATION</small>
+      </span>
+    </a>
+    <p>Small creations. Big smiles. <span>© <span id="year"></span> VVS Bracelet Creation</span></p>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/vvs_bracelet_creation/" target="_blank" rel="noopener">Instagram ↗</a>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal with Multi-Image Slider -->
+  <div class="modal hidden" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-backdrop" data-close aria-label="Close product details"></button>
+    <div class="modal-panel">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <div class="modal-gallery">
+        <div class="modal-slider-viewport" id="sliderViewport">
+          <div class="modal-slider-track" id="sliderTrack"></div>
+          <button class="slider-arrow prev hidden" id="sliderPrev" aria-label="Previous image">‹</button>
+          <button class="slider-arrow next hidden" id="sliderNext" aria-label="Next image">›</button>
+          <span class="slide-badge hidden" id="slideCounter">1 / 2</span>
+        </div>
+        <div class="modal-thumbs hidden" id="modalThumbs"></div>
+      </div>
+      <div class="modal-info">
+        <div class="modal-meta-top">
+          <p class="eyebrow" id="modalCategory">VVS COLLECTION</p>
+          <span class="modal-code-pill" id="modalCode">#1</span>
+        </div>
+        <h2 id="modalTitle">Design</h2>
+        <p class="modal-description" id="modalDescription"></p>
+        <div class="detail-line">
+          <span>Price</span>
+          <strong class="modal-price" id="modalPrice">₹199</strong>
+        </div>
+        <div class="detail-line">
+          <span>Customisation</span>
+          <strong>Names, initials &amp; colours on request</strong>
+        </div>
+        <div class="custom-note-box">
+          <label for="customNoteInput">Optional customisation note (name, letter, colour):</label>
+          <input id="customNoteInput" type="text" placeholder="e.g., Name 'AARAV', letter 'S', or gift wrap">
+        </div>
+        <div class="modal-cta-stack">
+          <button class="button primary full" id="modalWaPrimary">Order on WhatsApp (+91 95105 65323) ↗</button>
+          <button class="button secondary full" id="modalWaSecondary">Order on WhatsApp (+91 98981 18757) ↗</button>
+          <a class="button outline-insta full" id="modalInstaLink" href="https://www.instagram.com/vvs_bracelet_creation/" target="_blank" rel="noopener">DM on Instagram @vvs_bracelet_creation ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
